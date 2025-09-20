@@ -1,1 +1,1 @@
-export const serverURL = "http://localhost:4000"
+export const serverURL = "https://resume-builder-backend-qxh0.onrender.com"
